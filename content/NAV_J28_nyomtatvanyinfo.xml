@@ -18,4 +18,4 @@
     <CsatolmanyInformacio>serialize(array {/*:Doc_NAV_J28/*[local-name() = ('Form_NAV_J28')]/*[starts-with(local-name(), 'Attachment')]!map {"fileId":  string(fileId),"fileName":  string(fileName),"fileSize": xs:long(string(fileSize))}},map{"method":"json"} )</CsatolmanyInformacio>
     <KrCimzett>NAV</KrCimzett>
 </Nyomtatvanyinfo>
-<!--GZsolt teszt 5->
+<!--GZsolt teszt 6->
